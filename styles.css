@@ -694,26 +694,29 @@ textarea { resize: vertical; min-height: 110px; }
 @media (max-width: 900px) {
   .objetivo blockquote p,
   .objetivo blockquote p .segue { white-space: normal; }
+  .top { min-height: calc(56px + env(safe-area-inset-top)); }
   .brand {
     position: absolute;
-    top: calc(10px + env(safe-area-inset-top));
-    right: 10px;
-    width: 136px;
-    height: 30px;
+    top: calc(8px + env(safe-area-inset-top));
+    right: 8px;
+    width: min(188px, 50vw);
+    aspect-ratio: 3407 / 735;
+    height: auto;
     margin: 0;
     flex: none;
-    z-index: 2;
+    overflow: hidden;
+    z-index: 3;
   }
   .brand img {
-    width: 136px;
-    height: 30px;
-    max-width: 136px;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
     object-fit: contain;
-    object-position: right center;
+    object-position: center;
   }
   .rail-nav {
     width: auto;
-    max-width: calc(100% - 150px);
+    max-width: calc(100% - min(200px, 54vw));
     flex: 1 1 auto;
     flex-wrap: nowrap;
     gap: 8px;
